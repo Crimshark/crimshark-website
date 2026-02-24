@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crimshark</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f6f6f6;
+}
+
+/* HEADER */
+header{
+    background:#1f3640;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    margin:20px;
+    text-decoration:none;
+    color:#1f3640;
+    font-weight:bold;
+}
+
+/* SECTION */
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+/* PRODUCT GRID */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+button{
+    background:#1f3640;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0f2a35;
+}
+
+footer{
+    background:#1f3640;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CRIMSHARK</h1>
+<p>Ocean Crafted</p>
+<p>Handmade Ocean-Inspired Home Accessories</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#products">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Crimshark</h2>
+<p>
+Crimshark is a handmade brand creating ocean-inspired home accessories.
+Each product is carefully handcrafted to combine functionality,
+aesthetic value, and minimalist design.
+Inspired by the strength and beauty of the ocean,
+Crimshark brings warmth and character into your space.
+</p>
+</section>
+
+<section id="products">
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Crochet Coaster</h3>
+<p>$5.00</p>
+<a href="product.html"><button>View Product</button></a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Candle Holder</h3>
+<p>$10.00</p>
+<a href="product.html"><button>View Product</button></a>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: crimshark@email.com</p>
+<p>Instagram: @crimshark</p>
+</section>
+
+<footer>
+© 2026 Crimshark — Handmade in Indonesia
+</footer>
+
+</body>
+</html>
